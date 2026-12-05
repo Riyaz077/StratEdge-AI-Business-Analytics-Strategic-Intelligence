@@ -1,0 +1,26 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#080D19;--panel:#111B2E;--line:#202D43;--blue:#3B82F6;--cyan:#22D3EE;--muted:#94A3B8}
+html,body,[class*="css"]{font-family:'DM Sans',sans-serif}
+.stApp{background:radial-gradient(ellipse at 80% 0%,rgba(37,99,235,.10),transparent 34%),#080D19;color:#F1F5F9}
+.block-container{padding-top:1.5rem;max-width:1600px}
+[data-testid="stSidebar"]{background:#0A1020;border-right:1px solid #202D43}
+[data-testid="stSidebar"] .block-container{padding-top:1.2rem}
+[data-testid="stMetric"]{background:linear-gradient(145deg,#111B2E,#0D1424);border:1px solid #202D43;padding:15px 17px;border-radius:13px}
+[data-testid="stMetricLabel"]{color:#94A3B8}
+[data-testid="stMetricValue"]{font-family:'Manrope',sans-serif;font-weight:800}
+h1,h2,h3{font-family:'Manrope',sans-serif;letter-spacing:-.03em}
+h1{font-weight:800}
+.stButton>button,.stDownloadButton>button{border-radius:9px;border:1px solid #2B4265;background:#142744;color:#EAF2FF;font-weight:600}
+.stButton>button:hover,.stDownloadButton>button:hover{border-color:#3B82F6;color:white}
+div[data-testid="stDataFrame"]{border:1px solid #202D43;border-radius:10px}
+section[data-testid="stMain"] .stAlert{border-radius:10px}
+.stratedge-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 18px;margin-bottom:22px;border:1px solid #202D43;border-radius:14px;background:linear-gradient(100deg,#101A2D,#0D1424)}
+.stratedge-brand{font:800 17px Manrope,sans-serif;letter-spacing:-.5px}
+.stratedge-sub{font-size:11px;color:#94A3B8;letter-spacing:1px;text-transform:uppercase}
+.stratedge-status{font-size:11px;color:#86EFAC;background:#102B28;border:1px solid #1D5148;padding:6px 10px;border-radius:20px}
+.section-kicker{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#22D3EE;font-weight:700}
+.panel{background:#111B2E;border:1px solid #202D43;border-radius:13px;padding:16px}
+.footer-credit{border-top:1px solid #202D43;margin-top:42px;padding:18px 0 8px;text-align:center;color:#94A3B8;font-size:12px;letter-spacing:.2px}
+.small-muted{color:#94A3B8;font-size:12px}
+</style>

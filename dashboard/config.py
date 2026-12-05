@@ -1,0 +1,15 @@
+WORKSPACES = [
+("Executive Command Center","BUSINESS INTELLIGENCE"),
+("Revenue Intelligence","BUSINESS INTELLIGENCE"),
+("Profitability Analytics","BUSINESS INTELLIGENCE"),
+("Customer Intelligence","BUSINESS INTELLIGENCE"),
+("Sales Performance","BUSINESS INTELLIGENCE"),
+("Marketing Intelligence","STRATEGIC ANALYTICS"),
+("Financial Planning","STRATEGIC ANALYTICS"),
+("Predictive Analytics","STRATEGIC ANALYTICS"),
+("Product Intelligence","STRATEGIC ANALYTICS"),
+("Pricing Intelligence","STRATEGIC ANALYTICS"),
+("Market Intelligence","STRATEGIC ANALYTICS"),
+("Operational Analytics","DECISION INTELLIGENCE"),
+("Scenario Planning Studio","DECISION INTELLIGENCE"),
+("Data & Model Intelligence","DECISION INTELLIGENCE")]
